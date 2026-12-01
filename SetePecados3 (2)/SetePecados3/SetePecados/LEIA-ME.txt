@@ -1,0 +1,26 @@
+OS SETE PECADOS - O Cavaleiro (versao 0.2: Fases 1 e 2)
+
+=== MAC ===
+Criar o aplicativo (.app):
+ 1. Instale o Python 3 em https://www.python.org/downloads/ (se ainda nao tiver).
+ 2. De dois cliques em CRIAR_APP_MAC.command e espere terminar.
+    (Se o Mac recusar abrir: clique com o botao direito > Abrir. Se disser "permissao negada",
+     abra o Terminal e rode: chmod +x CRIAR_APP_MAC.command JOGAR.command)
+ 3. O app fica em dist/SetePecados.app. Arraste para a pasta Aplicativos.
+    Na primeira abertura: botao direito no app > Abrir > Abrir.
+Jogar sem criar o app: dois cliques em JOGAR.command.
+
+=== WINDOWS ===
+ 1. Instale o Python em https://www.python.org/downloads/ (marque "Add Python to PATH").
+ 2. JOGAR.bat abre o jogo. CRIAR_EXE.bat cria dist\SetePecados.exe.
+
+=== CONTROLES ===
+Mover: setas ou A/D | Pular: Espaco, Z ou K (segure = mais alto)
+Atacar: X ou J (segure cima = golpe para cima; baixo no ar = golpe para baixo, quica)
+Dash: C, L ou Shift | Curar: segurar F (33 de alma) | Banco: E | Pausa: Esc
+
+=== SE DER ERRO AO INSTALAR O PYGAME ===
+O jogo usa o pygame-ce (versao mantida pela comunidade, compativel com o pygame e com os
+Pythons mais novos, inclusive 3.15). Se voce instalou o "pygame" comum antes, rode:
+   py -m pip uninstall pygame
+   py -m pip install pygame-ce pyinstaller
